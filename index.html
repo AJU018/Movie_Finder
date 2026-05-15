@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="logo">🎬 MovieFinder</h1>
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Cari siri TV atau filem..."
+        />
+        <button id="searchBtn">Cari</button>
+      </div>
+      <div class="suggestion">
+        <span>Cadangan:</span> <button class="suggest-btn">Batman</button>
+        <button class="suggest-btn">Avengers</button>
+        <button class="suggest-btn">Spider-man</button>
+        <button class="suggest-btn">Stranger Things</button>
+      </div>
+      <p id="statusText" class="status">
+        Sila masukkan tajuk filem untuk memulakan carian.
+      </p>
+      <div id="movieContainer" class="movie-container"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
